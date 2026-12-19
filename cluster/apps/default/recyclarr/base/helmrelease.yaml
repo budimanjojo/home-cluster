@@ -24,7 +24,7 @@ spec:
           app:
             image:
               repository: ghcr.io/recyclarr/recyclarr
-              tag: 8.6.0@sha256:3c38ceeb54438dd8327e4e65c9b48ba601a6d20fff833342d93c9b0bc4b1930b
+              tag: 9.2.0@sha256:943f593c32a28ef808a29e376adee475ec3fd17bfa85289285e3c5c18a4a1d9b
             args: [sync]
             env:
               RECYCLARR_DATA_DIR: /tmp
