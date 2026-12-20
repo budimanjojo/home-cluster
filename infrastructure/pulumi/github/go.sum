@@ -820,6 +820,8 @@ github.com/pulumi/pulumi/sdk/v3 v3.280.0 h1:wxyNaNXRfOZpbo2FRNuiKW4MIyE2n9/STZkN
 github.com/pulumi/pulumi/sdk/v3 v3.280.0/go.mod h1:beyB2EV9X1drl6AaJp45NzMTZ7lml5xO2O0gRFe8W8o=
 github.com/pulumi/pulumi/sdk/v3 v3.281.0 h1:8t+2bw3uvpk9aQksanfpDS38Y8EJMtarol8z3MUg9F8=
 github.com/pulumi/pulumi/sdk/v3 v3.281.0/go.mod h1:EFOJOk+eq/kCOcsYg8JGMVx4etQCJ1S3UyatCYrLOp8=
+github.com/pulumi/pulumi/sdk/v3 v3.282.0 h1:5hKWnAM88YiKPK6Cbdsy+SHh1T/dtDhu3tg9eZElgwY=
+github.com/pulumi/pulumi/sdk/v3 v3.282.0/go.mod h1:EFOJOk+eq/kCOcsYg8JGMVx4etQCJ1S3UyatCYrLOp8=
 github.com/rivo/uniseg v0.1.0/go.mod h1:J6wj4VEh+S6ZtnVlnTBMWIodfgj8LQOQFoIToxlJtxc=
 github.com/rivo/uniseg v0.2.0/go.mod h1:J6wj4VEh+S6ZtnVlnTBMWIodfgj8LQOQFoIToxlJtxc=
 github.com/rivo/uniseg v0.4.4 h1:8TfxU8dW6PdqD27gjM8MVNuicgxIjxpm4K7x4jp8sis=
